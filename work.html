@@ -7,11 +7,12 @@
 <link rel="canonical" href="https://www.upwield.com/work.html">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Work — Upwield</title>
+<meta name="description" content="Upwield's work: live client sites you can open, deck samples and a real automation audit, unedited.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="upwield.css">
+<link rel="stylesheet" href="upwield.css?v=20261214">
 <style>
   /* Link rules live in each page's own <style> on this site, not in
      upwield.css — omitting them drops every link to browser-default blue. */
@@ -29,7 +30,7 @@
   .item{background:var(--paper);border:1.5px solid var(--paper-edge);border-radius:var(--r-lg);
         padding:26px 26px 24px;display:flex;flex-direction:column}
   .item .kind{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:700}
-  .item h3{font-family:var(--display);font-size:22px;margin:10px 0 0;letter-spacing:-.01em}
+  .item h2{font-family:var(--display);font-size:22px;margin:10px 0 0;letter-spacing:-.01em}
   .item p{color:var(--ink-2);line-height:1.5;margin-top:10px;font-size:15px;flex:1}
   .item .go{margin-top:16px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
   .note{color:var(--ink-3);font-size:14px;margin-top:30px;line-height:1.6;max-width:70ch}
@@ -42,6 +43,7 @@
     <div class="links">
       <a href="work.html" aria-current="page">Work</a>
       <a href="services.html">Services</a>
+      <a href="watch.html">Watch</a>
       <a href="index.html#maker">The maker</a>
     </div>
     <a class="btn btn-beam" href="intake.html">Start a project <span class="arr">&rarr;</span></a>
@@ -62,20 +64,20 @@
   <div class="grid">
     <div class="item">
       <div class="kind">Brand &amp; site</div>
-      <h3>I AM MAJOR KEY</h3>
+      <h2>I AM MAJOR KEY</h2>
       <p>Artist and culture brand, from identity through to a custom build that runs in production.</p>
       <a class="go" href="https://iammajorkey.com" target="_blank" rel="noopener">iammajorkey.com &rarr;</a>
     </div>
     <div class="item">
       <div class="kind">Brand &amp; site</div>
-      <h3>Exonerated Moving &amp; Logistics</h3>
+      <h2>Exonerated Moving &amp; Logistics</h2>
       <p>Brand, copy and site for a Philadelphia second-chance moving company that
         hires people the rest of the market will not.</p>
       <a class="go" href="https://exoneratedmovers.com" target="_blank" rel="noopener">exoneratedmovers.com &rarr;</a>
     </div>
     <div class="item">
       <div class="kind">Brand &amp; site</div>
-      <h3>Futuristamantes</h3>
+      <h2>Futuristamantes</h2>
       <p>An arts venture with a distinct visual identity, built to look considerably larger than
         the team behind it.</p>
       <a class="go" href="https://futuristamantes.com" target="_blank" rel="noopener">futuristamantes.com &rarr;</a>
@@ -86,19 +88,19 @@
   <div class="grid">
     <div class="item">
       <div class="kind">Sample deliverable</div>
-      <h3>A real audit, unedited</h3>
+      <h2>A real audit, unedited</h2>
       <p>The whole thing, unedited, so you can judge the depth before paying for one.</p>
       <a class="go" href="sample-audit.pdf" target="_blank" rel="noopener">Open the sample audit &rarr;</a>
     </div>
     <div class="item">
       <div class="kind">Deck production</div>
-      <h3>Decks that hold a room</h3>
+      <h2>Decks that hold a room</h2>
       <p>How investor, board, civic and advocacy decks are built, and what they cost.</p>
       <a class="go" href="decks.html">See deck production &rarr;</a>
     </div>
     <div class="item">
       <div class="kind">Software</div>
-      <h3>AppForge</h3>
+      <h2>AppForge</h2>
       <p>Describe an app in plain English and it generates a working web app you can use on the
         spot. Design is half the studio; this is the other half.</p>
       <a class="go" href="index.html#built">See the live demo &rarr;</a>
@@ -123,12 +125,13 @@
         <p style="margin-top:18px;font-family:var(--display);font-size:19px;color:var(--ink);
                   letter-spacing:-.02em;line-height:1.35;max-width:20ch">A one-person studio. You work directly with the maker.</p>
         <a href="intake.html" style="display:inline-flex;gap:8px;margin-top:20px;font-weight:600;color:var(--ink)">Start a project ↗</a>
+        <div class="social" data-social hidden><div class="lbl">Follow Upwield</div><ul data-social-list aria-label="Upwield on social media"></ul></div>
       </div>
       <div>
         <div class="lbl">Navigate</div>
         <div style="display:grid;gap:11px;font-size:14.5px">
           <a href="index.html">Home</a><a href="services.html">Services</a>
-          <a href="work.html">Work</a><a href="audit.html">Audit</a><a href="intake.html">Contact</a>
+          <a href="work.html">Work</a><a href="watch.html">Watch</a><a href="audit.html">Audit</a><a href="intake.html">Contact</a>
         </div>
       </div>
       <div>
@@ -153,6 +156,7 @@
     </div>
   </div>
 </footer>
+<script src="social.js?v=20261214" defer></script>
 <script data-goatcounter="https://stats.iswain.dev/s/upwield/count" async src="https://stats.iswain.dev/count.js"></script>
 </body>
 </html>
