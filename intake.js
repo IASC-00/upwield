@@ -7,7 +7,7 @@
      hello@upwield.com, so a real submission is NEVER lost — it
      opens the visitor's email with every answer filled in.
    ============================================================ */
-const ENDPOINT = "https://formspree.io/f/mzdaldva"; // Ian's Formspree form → iswaindev@proton.me
+const ENDPOINT = "https://formspree.io/f/mrpkklar"; // Formspree "Upwield intake" form -> iswaindev@proton.me (own form since 14 Dec; was shared mzdaldva)
 const DEMO = ENDPOINT.includes("YOUR_FORM_ID");
 
 const form   = document.getElementById('intake');
