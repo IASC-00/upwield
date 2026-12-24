@@ -21,6 +21,11 @@ const werr   = document.getElementById('werr');
 const ptag   = document.getElementById('pillarTag');
 let i = 0;
 
+// pricing.html links here with ?offer=…; only known values are used
+const OFFERS = {review:'Written review', audit:'Automation Audit', project:'Project', membership:'Membership'};
+const offerKey = new URLSearchParams(location.search).get('offer');
+const OFFER = Object.hasOwn(OFFERS, offerKey) ? OFFERS[offerKey] : '';
+
 const ACCENT = {sharp:'var(--ember)', lean:'var(--teal)', both:'var(--ink)'};
 const PNAME  = {sharp:'Look sharp', lean:'Run lean', both:'Both'};
 
@@ -68,6 +73,7 @@ function buildMailto(){
   const needL = PNAME[pick('need')] || '—';
   const body = [
     'New project inquiry via the Upwield site.','',
+    ...(OFFER ? ['Offer: '+OFFER] : []),
     'What they need: '+needL,
     'The situation: '+(g('trigger')||'—'),
     'Organization: '+(g('org_name')||'—'),
@@ -102,6 +108,7 @@ function showSuccess(mode){
       : need==='lean'
       ? "We'll reply by email within one business day with the fastest busywork to kill first — a real scope, not a sales call."
       : "Expect a reply by email within one business day with the fastest next step.";
+    if(offerKey==='review') msg.textContent = "We'll reply by email within one business day with the next step for your written review. Nothing is billed until you agree to it in writing.";
     row.innerHTML = '<a class="btn btn-ink" href="index.html#work">See the work <span class="arr">&rarr;</span></a><a class="btn btn-ghost" href="index.html">Back to home</a>';
   }
   document.getElementById('done').classList.add('show');
@@ -115,6 +122,10 @@ async function send(){
   if(new URLSearchParams(location.search).get('from')==='audit'){   // came from audit.html's CTA
     data.set('entry', 'audit');
     data.set('_subject', data.get('_subject')+' · Automation Audit');
+  }
+  if(OFFER){   // came from a pricing-page button: keep which offer they chose
+    data.set('offer', OFFER);
+    data.set('_subject', data.get('_subject')+' · '+OFFER);
   }
   if(DEMO){ showSuccess('mailto'); return; }   // no Formspree id yet → prefilled email, nothing lost
   next.disabled = true; next.textContent = 'Sending…';
